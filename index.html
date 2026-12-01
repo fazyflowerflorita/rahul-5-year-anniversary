@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>5-Year Work Anniversary Celebration</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Persistent signature nav — a circuit-style progress spine -->
+<nav class="circuit" aria-label="Journey progress">
+  <div class="circuit__line"><div class="circuit__fill" id="circuitFill"></div></div>
+  <ul class="circuit__nodes" id="circuitNodes">
+    <li class="circuit__node" data-target="1"><span></span></li>
+    <li class="circuit__node" data-target="2"><span></span></li>
+    <li class="circuit__node" data-target="3"><span></span></li>
+    <li class="circuit__node" data-target="4"><span></span></li>
+    <li class="circuit__node" data-target="5"><span></span></li>
+    <li class="circuit__node" data-target="6"><span></span></li>
+    <li class="circuit__node" data-target="7"><span></span></li>
+    <li class="circuit__node" data-target="8"><span></span></li>
+  </ul>
+</nav>
+
+<div class="stage" id="stage">
+
+  <!-- SCREEN 1 — Loading -->
+  <section class="screen screen--loader active" data-screen="1">
+    <div class="bg-parallax" data-depth></div>
+    <div class="particles" id="particles-1"></div>
+    <div class="loader">
+      <p class="eyebrow">Pride Technologies · MS Dynamics</p>
+      <h1 class="loader__title">Celebrating a <span>5-Year Work Anniversary</span></h1>
+      <p class="loader__subtitle">Innovation <span class="dot">•</span> Vision <span class="dot">•</span> Transformation</p>
+      <div class="loader__ring" aria-hidden="true">
+        <svg viewBox="0 0 120 120">
+          <circle class="ring__track" cx="60" cy="60" r="52"></circle>
+          <circle class="ring__progress" id="ringProgress" cx="60" cy="60" r="52"></circle>
+        </svg>
+        <span class="loader__pct" id="loaderPct">0%</span>
+      </div>
+      <button class="btn btn--gold" id="beginBtn" disabled>
+        <span>Begin Journey</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- SCREEN 2 — Guess the Leader -->
+  <section class="screen" data-screen="2">
+    <div class="bg-parallax" data-depth></div>
+    <div class="panel panel--mission">
+      <p class="eyebrow">Mission 01</p>
+      <h2 class="section-title">Guess the Leader</h2>
+      <p class="section-sub">A few clues to celebrate a leader who makes a difference.</p>
+
+      <ul class="clue-list" id="clueList">
+        <li class="clue" data-clue><span class="clue__mark">01</span>Senior Manager – MS Dynamics</li>
+        <li class="clue" data-clue><span class="clue__mark">02</span>MS Dynamics Leadership</li>
+        <li class="clue" data-clue><span class="clue__mark">03</span>Business Solutions Advocate</li>
+        <li class="clue" data-clue><span class="clue__mark">04</span>Collaborative Technology Leader</li>
+        <li class="clue" data-clue><span class="clue__mark">05</span>Committed to Team Success</li>
+      </ul>
+
+      <button class="btn btn--outline" id="continueBtn" data-next>
+        <span>Continue</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- SCREEN 3 — Reveal -->
+  <section class="screen" data-screen="3">
+    <div class="bg-parallax" data-depth></div>
+    <div class="particles" id="particles-3"></div>
+    <div class="panel panel--reveal">
+      <p class="eyebrow reveal-eyebrow">The leader is</p>
+      <div class="portrait">
+        <div class="portrait__glow"></div>
+        <div class="portrait__frame">
+          <img src="assets/rahul.jpg" alt="Portrait of the anniversary celebrant" onerror="this.closest('.portrait').classList.add('portrait--broken')">
+        </div>
+      </div>
+      <h2 class="reveal-name">Rahul Sharma</h2>
+      <p class="reveal-role">Senior Manager – MS Dynamics · Pride Technologies</p>
+      <button class="btn btn--gold" data-next>
+        <span>Continue</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- SCREEN 4 — Leadership Journey / Timeline (scroll-animated) -->
+  <section class="screen" data-screen="4">
+    <div class="bg-parallax" data-depth></div>
+    <div class="panel panel--timeline">
+      <p class="eyebrow">Mission 02</p>
+      <h2 class="section-title">The Leadership Journey</h2>
+      <p class="section-sub">A journey of leadership, collaboration, and continuous progress.</p>
+
+      <div class="timeline" id="timeline">
+        <div class="timeline__rail"><div class="timeline__rail-fill" id="railFill"></div></div>
+
+        <div class="timeline__item" data-year>
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <span class="timeline__year">Chapter 01</span>
+            <h3>Driving Innovation</h3>
+          </div>
+        </div>
+        <div class="timeline__item" data-year>
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <span class="timeline__year">Chapter 02</span>
+            <h3>Accelerating Digital Transformation</h3>
+          </div>
+        </div>
+        <div class="timeline__item" data-year>
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <span class="timeline__year">Chapter 03</span>
+            <h3>Leading Technology Excellence</h3>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn btn--outline" data-next>
+        <span>View Achievements</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- SCREEN 5 — Achievements -->
+  <section class="screen" data-screen="5">
+    <div class="bg-parallax" data-depth></div>
+    <div class="panel panel--achievements">
+      <p class="eyebrow">Mission 03</p>
+      <h2 class="section-title">A Leadership Celebration</h2>
+      <p class="section-sub">Celebrating the qualities that make a difference every day.</p>
+
+      <div class="cards" id="achievementCards">
+        <div class="card"><span class="card__icon">💡</span><h3>MS Dynamics Leadership</h3></div>
+        <div class="card"><span class="card__icon">🚀</span><h3>Solution-Oriented Thinking</h3></div>
+        <div class="card"><span class="card__icon">🌐</span><h3>Business Transformation</h3></div>
+        <div class="card"><span class="card__icon">🤝</span><h3>Team Collaboration</h3></div>
+        <div class="card"><span class="card__icon">⚙️</span><h3>MS Dynamics Expertise</h3></div>
+        <div class="card"><span class="card__icon">📈</span><h3>Continuous Improvement</h3></div>
+      </div>
+
+      <button class="btn btn--outline" data-next>
+        <span>See the Impact</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- SCREEN 6 — Technology Impact / Counters -->
+  <section class="screen" data-screen="6">
+    <div class="bg-parallax" data-depth></div>
+    <div class="panel panel--impact">
+      <p class="eyebrow">Mission 04</p>
+      <h2 class="section-title">Technology Impact</h2>
+      <p class="section-sub">Recognising the strengths behind meaningful technology delivery.</p>
+
+      <div class="cards" id="achievementCards">
+        <div class="card"><span class="card__icon">⚙️</span><h3>MS Dynamics Expertise</h3></div>
+        <div class="card"><span class="card__icon">🤝</span><h3>Collaborative Leadership</h3></div>
+        <div class="card"><span class="card__icon">🚀</span><h3>Business-Focused Solutions</h3></div>
+        <div class="card"><span class="card__icon">✨</span><h3>Continuous Growth</h3></div>
+      </div>
+
+      <button class="btn btn--outline" data-next>
+        <span>Read the Message</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- SCREEN 7 — Recognition Message -->
+  <section class="screen" data-screen="7">
+    <div class="bg-parallax" data-depth></div>
+    <div class="panel panel--congrats">
+      <p class="eyebrow">Final Chapter</p>
+      <h2 class="congrats-title">Happy 5-Year<br>Work Anniversary</h2>
+      <h3 class="congrats-name">Rahul Sharma</h3>
+      <p class="congrats-role">Senior Manager – MS Dynamics · Pride Technologies</p>
+
+      <p class="typewriter" id="typewriter" aria-live="polite"></p>
+
+      <button class="btn btn--gold" data-next id="toFinaleBtn" disabled>
+        <span>Open the Celebration</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- SCREEN 8 — Final Celebration -->
+  <section class="screen" data-screen="8">
+    <canvas id="confettiCanvas"></canvas>
+    <div class="particles particles--stars" id="particles-8"></div>
+    <div class="panel panel--finale">
+      <div class="trophy" aria-hidden="true">🏆</div>
+      <h2 class="finale-title">Celebrating Rahul Sharma</h2>
+      <p class="finale-sub">Wishing you continued success and many more milestones ahead.</p>
+      <button class="btn btn--gold" id="againBtn">
+        <span>Celebrate Again</span>
+      </button>
+    </div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
